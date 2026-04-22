@@ -14,14 +14,8 @@ public class Main {
 		BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
 		Scanner        sc = new Scanner(System.in);
 
-		String [] a = sc.nextLine().split("-");
-		
-		int aa = Integer.parseInt(a[0]);
-		int bb = Integer.parseInt(a[1]);
-		
-		String str  = String.format("%06d%07d", aa, bb);
-		
-		System.out.println(str);
+		String a = sc.nextLine();
+		System.out.println(a);
 		
 		bw.flush();
 		br.close();

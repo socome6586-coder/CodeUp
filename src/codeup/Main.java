@@ -25,6 +25,6 @@ public class Main {
 		
 		bw.flush();
 		br.close();
-
+ 
 	}
 }
